@@ -1,0 +1,21 @@
+/* Write your CSS here */
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #000000;
+  min-height: 100vh;
+}
+.error-message {
+  text-align: center;
+  color: #00e7ff;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 5px;
+}
+
+@media screen and (min-width: 768px) {
+  .error-message {
+    font-size: 40px;
+  }
+}

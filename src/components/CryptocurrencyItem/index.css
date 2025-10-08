@@ -1,0 +1,47 @@
+/* Write your CSS code here */
+.cryptocurrency-list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo-and-title-container {
+  display: flex;
+  align-items: center;
+}
+.curreny-logo {
+  width: 16px;
+  height: 16px;
+  margin-right: 5px;
+}
+.curreny-name {
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 500;
+}
+.usd-and-euro-container {
+  display: flex;
+  align-items: center;
+}
+.curreny-values {
+  color: #ffffff;
+  font-size: 15px;
+  font-family: Roboto;
+  font-weight: 500;
+  text-align: right;
+  margin-left: 5px;
+}
+
+@media screen and (min-width: 576px) {
+  .curreny-logo {
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+  }
+  .curreny-name {
+    font-size: 20px;
+  }
+  .curreny-values {
+    font-size: 15px;
+    margin-left: 40px;
+  }
+}

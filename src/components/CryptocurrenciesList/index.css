@@ -1,0 +1,93 @@
+/* Write your CSS code here */
+.crypto-list {
+  background-color: #000000;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.crypto-heading {
+  color: #00e7ff;
+  font-family: Roboto;
+  font-size: 30px;
+  font-weight: bold;
+}
+.crypto-img {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.cryptocurrency-list-container {
+  display: flex;
+  flex-direction: column;
+  border: 3px solid #00e7ff;
+  border-radius: 5px;
+  align-self: stretch;
+  margin-top: 20px;
+}
+
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  background-color: #092e33;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding: 10px;
+}
+.list-coin-heading {
+  color: #ffffff;
+  font-family: Roboto;
+  font-size: 15px;
+  font-weight: 500;
+  margin: 0px;
+}
+.usd-and-euro-container {
+  display: flex;
+  align-items: center;
+}
+.usd-heading {
+  color: #ffffff;
+  text-align: right;
+  font-family: Roboto;
+  font-size: 15px;
+  font-weight: 500;
+  margin: 0px;
+  margin-left: 5px;
+}
+.cryptocurrency-list {
+  padding-left: 25px;
+  padding-right: 25px;
+}
+
+@media screen and (min-width: 576px) {
+  .crypto-heading {
+    font-size: 40px;
+  }
+  .crypto-img {
+    width: 330px;
+    height: auto;
+  }
+  .list-header {
+    padding: 20px;
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+  .list-coin-heading {
+    font-size: 25px;
+  }
+  .usd-heading {
+    font-size: 25px;
+    margin-left: 40px;
+  }
+  .cryptocurrency-list {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .crypto-img {
+    width: 950px;
+  }
+}
